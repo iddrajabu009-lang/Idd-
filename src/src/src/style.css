@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 600px;
+  min-height: 100vh;
+  margin: auto;
+  padding-bottom: 90px;
+}
+
+header {
+  padding: 25px 20px;
+  background: #111;
+  border-bottom: 1px solid #b99735;
+}
+
+header h1 {
+  color: #fff;
+  margin: 0;
+  font-size: 28px;
+}
+
+header h1 span {
+  color: #d4af37;
+}
+
+header p {
+  color: #aaa;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #d4af37;
+}
+
+.balance {
+  background: linear-gradient(135deg, #302407, #111);
+  border: 1px solid #d4af37;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.balance h2 {
+  font-size: 32px;
+}
+
+.balance small,
+p {
+  color: #bbb;
+}
+
+.cards {
+  display: flex;
+  gap: 12px;
+}
+
+.card,
+.task {
+  background: #171717;
+  border: 1px solid #403515;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.card {
+  flex: 1;
+}
+
+.card h3 {
+  color: #d4af37;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  background: #d4af37;
+  color: #080808;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #555;
+  color: #ddd;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-around;
+  background: #111;
+  border-top: 1px solid #b99735;
+  padding: 12px 3px;
+}
+
+nav button {
+  background: transparent;
+  color: #aaa;
+  padding: 10px 5px;
+  font-size: 12px;
+}
+
+nav button.active {
+  color: #d4af37;
+  }
