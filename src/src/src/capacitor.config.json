@@ -1,0 +1,8 @@
+{
+  "appId": "com.iddpesa.app",
+  "appName": "IDD PESA",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
